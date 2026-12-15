@@ -1,29 +1,21 @@
-# Rollout rung
+# Rollout plan
 
 > Module 5 · Drive adoption with a staged rollout
-> Harbor today. The rungs change who uses the draft. They do not add a tool.
+> The Marlow pilot, from the first test to the last site.
 
-Replace every blank. Commit this file with the message `Place Harbor on a rung.`
+## The benchmark pre-flight check
 
-## Today
+> Move to integrated testing when The first comes from the pre-flight check. The second comes from the client’s weekly volume, counting only the cases the system will handle. reaches The phase runs until enough of each type has appeared. on The phase runs until enough of each type has appeared., and The rarest case type sets the length of the phase. Here it is 5 weeks. A phase that fails its check runs a second time, and surprises will come. Plan for both: 5 + 1 = 6 weeks in the plan. has not been triggered.
 
-- Rung (shadow, assisted, or supervised): _____
-- Evidence: _____
+## Schedule
 
-## Gate to the next rung
-
-Write the gate in Dana's numbers or in Elena's returns. Write what that rung does not unlock. `memo.submit` stays off the list.
-
-- Next rung: _____
-- Gate: _____
-- Still refused: _____
-
-## Incident path
-
-| When | Who | Does |
+| Phase | Weeks | What it proves |
 |---|---|---|
-| The draft is wrong | _____ | _____ |
-| That hour | _____ | _____ |
-| A wrong figure left the building | _____ | _____ |
+| Pre-production on real data | weeks 1 to 2 | It holds up on real cases. |
+| Benchmark and iterate | weeks 3 to 5 | It is good enough to show the client. |
+| Integrated testing | weeks 6 to 7 | It works beyond the cases it was built with. |
+| UAT | weeks 8 to 9 | The super users can do the work with it. |
+| Go-live at the first site | week 10 | It works with real consequences. |
+| Hypercare | weeks 11 to 13 | It is stable. |
+| Widen to the rest of the desk | weeks 14 to 15 | It holds up across the whole desk. |
 
-If the path depends on the agent stopping itself, rewrite it.
