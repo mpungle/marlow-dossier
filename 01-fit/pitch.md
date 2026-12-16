@@ -1,48 +1,47 @@
-# Day-one pitch
+# Kickoff pitch
 
 > Module 1 · Choose the Right Client and Pitch the Plan
-> Marlow, commercial onboarding. Your first meeting with the sponsor.
 
-You have chosen Marlow. Before anyone has mapped the desk, you pitch Dana Ruiz a first plan. You do not know enough yet, and that is normal: say what you know, what you would build, and what you still need to find out.
-
-Talk it through with your group, then write your own. Each person commits their own copy with the message `Pitch Marlow to Dana.` In Module 6 you compare this pitch with your finished dossier.
-
-Keep each part to a short paragraph, or one sketch. The whole pitch should take two minutes to present.
+Marlow, commercial onboarding. Your first meeting with the sponsor.
 
 ## 1. The problem or the use case
 
-What is broken, and the use case you would focus on first. Cite `marlow/engagement.md`.
+Last quarter the desk handled 118 files. Compliance sent each one back 2.3 times on average, and the median file took 11 days.
 
-_____
+First use case: catch four return reasons before a file reaches compliance: a missing source document, a Vault file under the wrong entity, an unresolved Screen status, and undisclosed related-party use of proceeds.
 
 ## 2. How the work is done today
 
-Who touches a file, and which systems hold what? One or two sentences. Cite `marlow/README.md` or `marlow/cast.md`.
-
-_____
+A relationship manager builds each file by hand from five systems, including Vault (documents) and Screen (screening status).
+Compliance reviews it and sends it back if something is missing or wrong.
+The credit committee reads one memo and decides.
 
 ## 3. A rough system sketch
 
-Boxes and arrows: what the system reads, what it drafts, and where a person signs. Ask Claude Code for a Mermaid diagram and paste it below.
+Reads: five systems → Checks: four return reasons → Drafts: the file, with sources linked and gaps marked → Relationship manager fixes gaps and signs → Compliance reviews and signs → Credit committee decides
 
-_____
+The tool never clears a Screen alert or makes a credit decision
 
 ## 4. How we will know it works
 
-What would you measure, on how many files, before Dana funds the pilot?
+On 15 files in a row, with none left out:
 
-_____
+median cycle time of 5 days or less
+zero returns for the four reasons, on checks agreed before file 1
+
+Both must pass. We will also report every other return.
 
 ## 5. What we don't know yet
 
-At least three open questions you would chase in week one.
-
-1. _____
-2. _____
-3. _____
+Which return reason costs the most days?
+How does each relationship manager work around these problems today?
+What is holding up Harbor & Co (CL-7781), whose board meets on 23 October?
+Which systems and checks will the pilot be allowed to use?
 
 ## 6. The ask
 
-What you need from Dana, Sam and compliance in the first week.
+By 16 October:
 
-_____
+Dana (sponsor): a slice of at least 5 files a week, and one definition of when the clock starts and stops.
+Sam (owner): two named analysts, a Marlow-controlled place to host it, and help getting read-only access.
+Compliance: last quarter's return notes, an hour on Harbor, and a list of what a person must always decide.
