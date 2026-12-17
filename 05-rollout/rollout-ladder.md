@@ -18,4 +18,3 @@
 | Go-live at the first site | week 10 | It works with real consequences. |
 | Hypercare | weeks 11 to 13 | It is stable. |
 | Widen to the rest of the desk | weeks 14 to 15 | It holds up across the whole desk. |
-
