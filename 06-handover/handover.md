@@ -15,62 +15,121 @@ Why these two: Sam is the onboarding operations lead and the named post-handover
 
 # Handover pack: Marlow onboarding pilot
 
-**For:** Sam Okonkwo (technical owner), Priya Shah (domain champion)
-**Embedded support ends:** Friday 18 December 2026
+**For:** Sam Okonkwo (technical owner, acceptance pending), Priya Shah (domain champion)
+**Embedded support ended:** Friday 18 December 2026
 
-## 1. Who does what
-
-| Person | Does | Does not |
-|---|---|---|
-| Sam | Owns the desk after handover and runs the entry below | Clear a Screen status |
-| Priya | Uses the drafts, holds suspect ones, confirms the re-drafted queue, signs anything going to committee | Own the pilot, or set a Screen status |
-| Elena Voss | Clears or escalates Screen reviews, in Northline's tool | |
-| Marlow IT | Points the pilot at the correct Northline feed. **Missing: named contact** | |
-
-Sam's ownership depends on a handover of four pages or fewer that two analysts can run without Priya. **Missing: proof that two analysts have done so.**
-
-## 2. Runbook entry
+## Runbook
 
 **Name:** Northline Screen timeout leaves drafts in Review with no case number
 
 **Symptom:** Drafts show "review, case: none", including for clients who should be clear.
 
 **How to confirm**
-- Check the Screen status and whether Northline responded. A genuine review has a case number, such as NS-4491. During the outage, an unanswered lookup produced review, case: none.
-- Check whether other drafts from the same run show the same thing. On go-live day, all four in the 09:04 run did.
-- Check that the Screen call got no answer. **Missing: where Sam looks this up.**
 
-**Usual cause:** Seen once. Northline moved its feed to v3 at midnight, and the pilot was not yet pointed at v3. **Missing: evidence of any other cause.**
+First check whether Northline responded to the lookup. That decides what to do:
 
-**Steps**
-1. Priya holds drafts showing review, case: none when the lookup timed out or returned no answer.
+| What happened | What to do |
+|---|---|
+| The lookup received no answer, and the draft shows `review, case: none` | This is a timeout. Follow the recovery steps below. |
+| Northline returned `review, case: none` | Hold the draft, log the response and escalate to Elena for verification. |
+| Northline returned `review` with a case number, such as NS-4491 | This is a genuine review. It stays with Elena. |
+| Northline returned `clear, case: none` | This is a valid result. |
+
+Then check whether other drafts from the same run show the same thing. On go-live day, all four in the 09:04 run did.
+
+**Usual cause:** Seen once. Northline moved its feed to v3 at midnight, and the pilot was not yet pointed at v3.
+
+**Timeout recovery steps**
+1. Priya holds drafts showing `review, case: none` when the lookup timed out or returned no answer.
 2. Sam lists all files drafted since the first unanswered call, including overnight ones. Last time there were six.
 3. Sam sends Elena the evidence and asks whether Northline changed its feed.
 4. Marlow IT corrects the feed connection.
 5. Sam re-drafts one file and checks that it shows a real Screen result.
-6. Sam re-drafts every file on the list. **Missing: re-draft instructions for the live queue.**
+6. Sam re-drafts every file on the list.
 7. Priya confirms the queue. Reviews with a case number stay with Elena.
 
 **Stop and call**
 - **Call Marlow IT** if the test file still gets no answer. Do not re-draft the rest.
-- **Call Elena** if a file shows `review` with a case number. A `block` does not go to committee.
-- A returned clear, case: none is valid. A review with a Northline case number stays with Elena.
-- **Missing: a time limit for escalating, phone numbers, and who can switch drafting off.**
+- **Call Elena** if Northline returns `review`, with or without a case number. A `block` does not go to committee.
 
-**Who takes it next:** Elena, then Marlow IT. Last time, Elena identified the feed change and called IT. **Missing: a Northline contact, and cover if Elena is away.**
+**Who takes it next:** Elena, then Marlow IT. Last time, Elena identified the feed change and called IT.
 
 **What to tell users:** "Screen is not answering, so drafts showing 'review, case: none' have not been screened. Please hold them and do not send them to committee. We will re-draft them and tell you when the queue is ready."
-Triage and escalation. Stop if harm has reached a customer or the system has acted outside its limits. For a wrong-entity Vault citation, hold the affected draft, check whether other drafts cite the same file, and escalate to Sam. Send the pattern to Kestrel’s platform team if it appears in a second file. Fix today if the system is wrong or down and nobody outside the desk has been harmed. For a 7-day median over 15 files, trace where those files spent time and update Dana. Log routine questions for the review call. For a Ready-status question, trace the supporting evidence and stop the affected file if a required check was bypassed. A Screen timeout is indicated by an unanswered call with review, case: none. A returned clear, case: none is a valid result.
 
-Before sign-off, confirm the live run and re-draft steps, log locations, pause authority and escalation contacts. Record two analysts each running a file using the pack without Priya or the embedded engineer.
----
+### Triage and escalation
 
-**Check before you hand this over**
-- **Sam's steps are my proposal.** The incident note shows you doing steps 2, 3, 5 and 6. I gave them to Sam because he is the named owner, so he needs to agree.
-- **The feed check has no confirmed owner.** You planned to ask Marlow IT to own an alert that also pauses drafting. The files don't show whether they agreed.
-- **The user message is my wording.** Your original holding message to Priya isn't in the files.
+- **Stop** if harm has reached a customer or the system has acted outside its limits. For a wrong-entity Vault citation, hold the affected draft, check whether other drafts cite the same file, and escalate to Sam. Send the pattern to Kestrel’s platform team if it appears in a second file.
+- **Fix today** if the system is wrong or down and nobody outside the desk has been harmed. For a 7-day median over 15 files, trace where those files spent time and update Dana.
+- **Log it** for routine questions, and raise them on the review call. For a Ready-status question, trace the supporting evidence and stop the affected file if a required check was bypassed.
 
-I haven't saved this to the repo. The gaps to close first are where Sam sees the failed call, how he re-drafts, and who he calls at Marlow IT, because the pilot's embedded support ends tomorrow.
+**Handover actions**
+- [ ] Confirm where Sam looks up a failed Screen call.
+- [ ] Confirm the live run and re-draft steps for the queue.
+- [ ] Agree the recovery steps with Sam. On go-live day the embedded engineer did steps 2, 3, 5 and 6.
+- [ ] Name a Marlow IT contact and a Northline contact, with phone numbers.
+- [ ] Set a time limit for escalating.
+- [ ] Name cover for Elena when she is away.
+- [ ] Record any other cause of this symptom. Only the feed change has been seen so far.
+- [ ] Define what makes a file Ready and where the evidence for that status is kept.
+- [ ] Write the recovery steps for a wrong-entity Vault file.
+- [ ] Confirm where the cycle-time figures are found.
+
+## Owner
+
+**Technical owner:** Sam Okonkwo. He is the named owner, and his acceptance is pending.
+
+**Domain champion:** Priya Shah.
+
+| Person | Does | Does not |
+|---|---|---|
+| Sam | Owns the desk once he accepts the handover, and runs the runbook entry | Clear a Screen status |
+| Priya | Uses the drafts, holds suspect ones, confirms the re-drafted queue, signs anything going to committee | Own the pilot, or set a Screen status |
+| Elena Voss | Clears or escalates Screen reviews, in Northline's tool | |
+| Marlow IT | Points the pilot at the correct Northline feed | |
+
+Sam's ownership depends on a handover of four pages or fewer that two analysts can run without Priya.
+
+**Handover actions, before sign-off**
+- [ ] Two analysts each run a file independently using this pack, without Priya or the embedded engineer. Record both runs.
+- [ ] Confirm the live re-draft steps, the failed-call log location and the Marlow IT contact, as listed under Runbook.
+- [ ] Record Sam's decision to accept or decline.
+
+## Evals
+
+Harbor, Kestrel and Copperline passed all Module 4 checks. See [the eval results](../04-build/evals/results.md).
+
+**Handover actions**
+- [ ] Complete Elena's separate test on 20 to 30 files.
+- [ ] Complete the two analyst runs.
+
+## Access review
+
+The pilot runs as the service account `svc-onboarding-draft`. Source access is read-only, and writing is limited to Memo staging.
+
+**Handover actions, before sign-off**
+- [ ] Review `svc-onboarding-draft` against the [approved tool list](../marlow/tools.md) and client scope.
+- [ ] Confirm who reviews access.
+- [ ] Confirm how the embedded engineer's access is removed.
+
+## Off switch
+
+Sam is the proposed pause owner. If drafting is paused, Priya holds affected drafts and uses the manual workflow.
+
+**Handover actions**
+- [ ] Confirm the live control that pauses drafting.
+- [ ] Confirm Sam's authority to use it.
+- [ ] Confirm who owns the Screen feed check. The plan was to ask Marlow IT to own an alert that also pauses drafting if Northline times out. Their agreement is not recorded.
+
+## End date
+
+Embedded support ended on Friday 18 December 2026. Handover acceptance remains pending.
+
+## Platform note
+
+The desk sample found wrong-entity Vault filings in 9 of 30 returned files, across nine different relationship managers. See [the desk sample](../marlow/desk-sample.md).
+
+**Handover action**
+- [ ] Refer the pattern to Kestrel’s platform team for review of a reusable check for correct legal-entity placement.
 
 ## What I kept, and why
 
