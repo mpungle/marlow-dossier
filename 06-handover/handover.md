@@ -36,14 +36,14 @@ Sam's ownership depends on a handover of four pages or fewer that two analysts c
 **Symptom:** Drafts show "review, case: none", including for clients who should be clear.
 
 **How to confirm**
-- Check the case number. A real review has one, such as NS-4491. A timeout shows "none".
+- Check the Screen status and whether Northline responded. A genuine review has a case number, such as NS-4491. During the outage, an unanswered lookup produced review, case: none.
 - Check whether other drafts from the same run show the same thing. On go-live day, all four in the 09:04 run did.
 - Check that the Screen call got no answer. **Missing: where Sam looks this up.**
 
 **Usual cause:** Seen once. Northline moved its feed to v3 at midnight, and the pilot was not yet pointed at v3. **Missing: evidence of any other cause.**
 
 **Steps**
-1. Priya holds every draft showing "case: none".
+1. Priya holds drafts showing review, case: none when the lookup timed out or returned no answer.
 2. Sam lists all files drafted since the first unanswered call, including overnight ones. Last time there were six.
 3. Sam sends Elena the evidence and asks whether Northline changed its feed.
 4. Marlow IT corrects the feed connection.
@@ -54,7 +54,7 @@ Sam's ownership depends on a handover of four pages or fewer that two analysts c
 **Stop and call**
 - **Call Marlow IT** if the test file still gets no answer. Do not re-draft the rest.
 - **Call Elena** if a file shows `review` with a case number. A `block` does not go to committee.
-- Never treat "case: none" as clear.
+- A returned clear, case: none is valid. A review with a Northline case number stays with Elena.
 - **Missing: a time limit for escalating, phone numbers, and who can switch drafting off.**
 
 **Who takes it next:** Elena, then Marlow IT. Last time, Elena identified the feed change and called IT. **Missing: a Northline contact, and cover if Elena is away.**
