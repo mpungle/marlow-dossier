@@ -46,11 +46,11 @@ Some fixes have no owner. Nobody has confirmed who can move the waiver
 |---|---|---|
 | Read the client's request | Human |  |
 | Tell the sponsor what is coming | Delete |  |
-| Check the client record and legal entity | Automate |  |
-| Check the facility and covenants | Automate |  |
-| Search Vault for the documents | Automate |  |
+| Check the client record and legal entity | Automate | Code reads the legal entity from Atlas using the client ID. |
+| Check the facility and covenants | Automate | Code reads Ledger and flags open covenant breaches. |
+| Search Vault for the documents | Automate | Code checks document presence and folder placement against the confirmed checklist. |
 | Move a misfiled document | Human |  |
-| Read the Screen status | Automate |  |
+| Read the Screen status | Automate | Code reports the status returned by Northline and flags an unanswered check. |
 | Clear or escalate a Screen review | Human |  |
 | Take the client's calls | Human |  |
 | Keep side notes | Human |  |
