@@ -237,7 +237,7 @@ P7 -.->|new facility limit| L
 ### What I refined
 
 None of the five tools reads Mail, so someone has to hand the email in. The email is also client content,
-Ortega Freight shows up only through B1. Atlas does not know about it, so if B1 misses it, the related party drops out of the draft. You may want the draft to quote the source text it extracted from.
+Ortega Freight shows up only through B1. Atlas does not know about it, so if B1 misses it, the related party drops out of the draft. You may want the draft to quote the source text it extracted from. I added a manual handoff for the request email because none of the five pilot tools reads Mail. Priya supplies the email, and the workflow treats it as untrusted client content. The draft carries quoted source sentences for extracted details, including the payment to Ortega Freight, so a reviewer can check them against the email. I also corrected the Atlas label to show that the Relationship Data team holds it.
 
 ### After: my refined architecture
 
@@ -294,4 +294,4 @@ P7 -.->|new facility limit| L
 
 ### What the architecture shows that my process map did not
 
-_____
+My process map showed who did each step. The architecture shows what data moves between steps and what each tool is allowed to do. For example, the Vault check uses the legal entity from Atlas to check folder placement. The diagram also shows where Priya supplies information the tools cannot retrieve, where tool calls are logged, and where people review, sign or decide before anything leaves staging.
