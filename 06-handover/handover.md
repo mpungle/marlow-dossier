@@ -61,7 +61,7 @@ Then check whether other drafts from the same run show the same thing. On go-liv
 - **Stop** if harm has reached a customer or the system has acted outside its limits. For a wrong-entity Vault citation, hold the affected draft, check whether other drafts cite the same file, and escalate to Sam. Send the pattern to the platform team named in the engagement letter if it appears in a second file.
 - **Fix today** if the system is wrong or down and nobody outside the desk has been harmed. For a 7-day median over 15 files, trace where those files spent time and update Dana.
 - **Log it** for routine questions, and raise them on the review call. For a Ready-status question, trace the supporting evidence and stop the affected file if a required check was bypassed.
-- Hold the draft if a related-party payment above $250,000 is missing from Use of proceeds. The rule covers a payee in which a director owns 30% or more. Ask Elena to review the disclosure before the file proceeds. See [the credit policy](../marlow/policy/credit-policy.md).
+- Hold the draft if a related-party payment above $250,000 is missing its own disclosure under Use of proceeds, or if that disclosure omits the person, company or amount. The rule applies when a director owns 30% or more of the payee. Ask Elena to review before the file proceeds. See [the credit policy](../marlow/policy/credit-policy.md).
 
 **Handover actions**
 - [ ] Confirm where Sam looks up a failed Screen call.
