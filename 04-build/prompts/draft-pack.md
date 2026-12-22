@@ -31,6 +31,8 @@ Use these six headings, in this order:
 5. Use of proceeds — Include any related-party payment above the policy threshold.
 6. Recommendation — Leave this section blank for Priya.
 
+Then write a list of open items.
+
 ## When unsure
 
 Flag it. Do not guess. Write "Needs a person:" and say what is missing.
