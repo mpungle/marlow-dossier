@@ -5,7 +5,7 @@
 
 ## The benchmark pre-flight check
 
-> Move to integrated testing when The first comes from the pre-flight check. The second comes from the client’s weekly volume, counting only the cases the system will handle. reaches The phase runs until enough of each type has appeared. on The phase runs until enough of each type has appeared., and The rarest case type sets the length of the phase. Here it is 5 weeks. A phase that fails its check runs a second time, and surprises will come. Plan for both: 5 + 1 = 6 weeks in the plan. has not been triggered.
+> Move to integrated testing when the draft flags 100% of applicable blockers across 15 consecutive eligible files reviewed against Elena’s expected results. Stop if any draft implies committee readiness with an open blocker, misstates the Screen result, or reports a document as verified without evidence.
 
 ## Schedule
 
