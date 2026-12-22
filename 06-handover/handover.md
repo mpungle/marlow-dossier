@@ -58,7 +58,7 @@ Then check whether other drafts from the same run show the same thing. On go-liv
 
 ### Triage and escalation
 
-- **Stop** if harm has reached a customer or the system has acted outside its limits. For a wrong-entity Vault citation, hold the affected draft, check whether other drafts cite the same file, and escalate to Sam. Send the pattern to Kestrel’s platform team if it appears in a second file.
+- **Stop** if harm has reached a customer or the system has acted outside its limits. For a wrong-entity Vault citation, hold the affected draft, check whether other drafts cite the same file, and escalate to Sam. Send the pattern to the platform team named in the engagement letter if it appears in a second file.
 - **Fix today** if the system is wrong or down and nobody outside the desk has been harmed. For a 7-day median over 15 files, trace where those files spent time and update Dana.
 - **Log it** for routine questions, and raise them on the review call. For a Ready-status question, trace the supporting evidence and stop the affected file if a required check was bypassed.
 
@@ -92,11 +92,12 @@ Sam's ownership depends on a handover of four pages or fewer that two analysts c
 **Handover actions, before sign-off**
 - [ ] Two analysts each run a file independently using this pack, without Priya or the embedded engineer. Record both runs.
 - [ ] Confirm the live re-draft steps, the failed-call log location and the Marlow IT contact, as listed under Runbook.
+- [ ] Print the seven-section pack from the copy Sam will use and confirm it is four pages or fewer. Test prints gave four pages on A4, but five on US Letter with 12 point text.
 - [ ] Record Sam's decision to accept or decline.
 
 ## Evals
 
-Harbor, Kestrel and Copperline passed all Module 4 checks. See [the eval results](../04-build/evals/results.md).
+Harbor, Kestrel and Copperline passed all checks in one lab run per case, graded against the course fallback answers. Elena’s separate 20–30-file test is pending. See [the eval results](../04-build/evals/results.md).
 
 **Handover actions**
 - [ ] Complete Elena's separate test on 20 to 30 files.
@@ -105,6 +106,8 @@ Harbor, Kestrel and Copperline passed all Module 4 checks. See [the eval results
 ## Access review
 
 The pilot runs as the service account `svc-onboarding-draft`. Source access is read-only, and writing is limited to Memo staging.
+
+The repo records `vault.lookup` grants for Harbor, Kestrel Tools and Copperline only. Before enabling the Vault check for other clients in the simulated go-live queue, verify and record their grants.
 
 **Handover actions, before sign-off**
 - [ ] Review `svc-onboarding-draft` against the [approved tool list](../marlow/tools.md) and client scope.
@@ -129,7 +132,7 @@ Embedded support ended on Friday 18 December 2026. Handover acceptance remains p
 The desk sample found wrong-entity Vault filings in 9 of 30 returned files, across nine different relationship managers. See [the desk sample](../marlow/desk-sample.md).
 
 **Handover action**
-- [ ] Refer the pattern to Kestrel’s platform team for review of a reusable check for correct legal-entity placement.
+- [ ] Refer the pattern to the platform team named in the engagement letter for review of a reusable check for correct legal-entity placement.
 
 ## What I kept, and why
 
