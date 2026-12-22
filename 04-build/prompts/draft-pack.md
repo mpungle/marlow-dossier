@@ -22,7 +22,14 @@ You have no tools. The harness has already read Ledger, Atlas, Vault and Screen.
 
 ## The format
 
-Write the six sections of a committee pack, then a list of open items.
+Use these six headings, in this order:
+
+1. Facility history — Include the Ledger figures and waiver status.
+2. Relationship — Use the legal entity name exactly as it appears in Atlas.
+3. Document checklist — Show what is in the correct Vault folder, what is missing, and what is misfiled.
+4. Screen status — Quote the recorded status exactly.
+5. Use of proceeds — Include any related-party payment above the policy threshold.
+6. Recommendation — Leave this section blank for Priya.
 
 ## When unsure
 
